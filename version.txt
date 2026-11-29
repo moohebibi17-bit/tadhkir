@@ -1,8 +1,8 @@
 # Read by the app to find updates (Updater.kt). Upload this file LAST, after the APK it names.
-versionCode=4
-versionName=0.3.0
-file=tadhkir-0.3.0.apk
-size=4895199
-sha256=719bb6f64385da01a04ac6b34d052eb43c5a9105da063b63a0ff47898f6dc29c
-notes.ar=تحديثات من داخل التطبيق، وصفحة «أيقونة الشاشة» لإضافة زر التسجيل إلى الشاشة الرئيسية.
-notes.fr=Mises à jour dans l’application et page « Icône d’accueil » pour ajouter le bouton d’enregistrement.
+versionCode=5
+versionName=0.3.1
+file=tadhkir-0.3.1.apk
+size=4895239
+sha256=a70dd26a21f4051a515a9a7fd9a43abe09baf5d836b440a401c5b19d360d82ad
+notes.ar=كل تحديث جديد يظهر في الصفحة الرئيسية، ويصلك إشعار به حتى والتطبيق مغلق.
+notes.fr=Chaque nouvelle version s’affiche sur la page principale, avec une notification même si l’application est fermée.
