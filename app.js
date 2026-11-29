@@ -58,7 +58,7 @@
   const android = /Android (\d+)/.exec(ua);
   const note = apple ? 'التطبيق لأندرويد برك. ما كاينش نسخة للآيفون ضرك.'
     : android && +android[1] < 8 ? 'هاتفك فيه أندرويد قديم. التطبيق يحتاج أندرويد 8 وما فوق.'
-    : !android ? 'افتح هذا الموقع من هاتف أندرويد باش تثبت التطبيق (4.9 MB).' : '';
+    : !android ? 'افتح هذا الموقع من هاتف أندرويد باش تثبت التطبيق (6.9 MB).' : '';
   if (note) document.querySelectorAll('[data-fit]').forEach(p => { p.textContent = note; });
 
   // On phones the download button follows, except where one is already on screen.
