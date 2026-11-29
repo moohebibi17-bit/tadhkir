@@ -1,8 +1,8 @@
 # Read by the app to find updates (Updater.kt). Upload this file LAST, after the APK it names.
-versionCode=6
-versionName=0.4.0
-file=tadhkir-0.4.0.apk
-size=6942410
-sha256=5368d5c7be4137a56770ae91b0428cda7a4c050b36f07a57b0b93a8ac3c584cf
-notes.ar=إعلانات من Google عند فتح التطبيق، مرة كل 15 دقيقة على الأكثر، ليبقى مجانياً. تجد صفحة الخصوصية الجديدة في الموقع.
-notes.fr=Annonces Google à l’ouverture, au plus une toutes les 15 minutes, pour que l’application reste gratuite. Nouvelle page de confidentialité sur le site.
+versionCode=7
+versionName=0.5.0
+file=tadhkir-0.5.0.apk
+size=6952734
+sha256=1a920097150f33e15c516ae674dc48f22a6677cca7c515e244c5821931ce94c5
+notes.ar=شعار جديد لزر التسجيل في الشاشة الرئيسية. ولخصوصيتك: بيانات التطبيق لا تدخل بعد الآن في النسخ الاحتياطي السحابي لأندرويد. التفاصيل في صفحة الخصوصية في الموقع.
+notes.fr=Nouveau logo pour le bouton d’enregistrement. Confidentialité : les données de l’application ne sont plus incluses dans la sauvegarde cloud d’Android (détails sur le site).
