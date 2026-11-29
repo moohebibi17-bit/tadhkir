@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar-DZ" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تذكير: قولها، وهو يفكرك</title>
+<meta name="description" content="تطبيق تذكير مجاني لأندرويد. اضغط واهدر بالدارجة أو العربية أو الفرنسية، وهو يفكرك في الوقت أو كي توصل للمكان.">
+<meta name="theme-color" content="#0B7D59">
+<meta property="og:title" content="تذكير: قولها، وهو يفكرك">
+<meta property="og:description" content="اضغط واهدر، وهو يفكرك في الوقت أو كي توصل للمكان. مجاني لأندرويد.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://moohebibi17-bit.github.io/tadhkir/share.png">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="alexandria.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#download">روح للتحميل</a>
+
+<header class="hero">
+  <nav class="top" aria-label="الرئيسية">
+    <a class="brand" href="#top" id="top"><img src="logo.svg" alt="" width="44" height="44"> تذكير</a>
+    <a class="top-link" href="#video">شوف الفيديو</a>
+  </nav>
+
+  <div class="hero-grid">
+    <div class="pitch">
+      <h1>قولها،<br>وهو يفكرك.</h1>
+      <p class="lead">بلا كتابة وبلا تعقيد. اهدر بالدارجة، بالعربية ولا بالفرنسية، و«تذكير» يفهم الوقت ولا المكان.</p>
+      <a class="get" data-download href="tadhkir-0.2.0.apk" download>حمّل التطبيق</a>
+      <p class="fine" data-fit>مجاني، <bdi dir="ltr">4.9 MB</bdi>، لأندرويد 8 وما فوق (64 بت)</p>
+    </div>
+
+    <div class="demo">
+      <div class="dhal">
+        <svg viewBox="22 10 56 74" aria-hidden="true"><path d="M45 42C58 45 69 52 69 62.5C69 70.5 62 74 53 74H31"/></svg>
+        <button type="button" class="dot" id="mic" aria-describedby="demo-note">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11z"/></svg>
+          <span class="sr">اضغط مطولاً وجرب المثال</span>
+        </button>
+        <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="say">
+        <p class="words" id="words">اضغط مطولاً على النقطة</p>
+        <p class="pill" id="answer" role="status"></p>
+      </div>
+      <p class="fine" id="demo-note">هذا مثال برك، الموقع ما يسجلش صوتك.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="talk" aria-labelledby="talk-title">
+    <h2 id="talk-title">اهدر كيما تهدر ديما</h2>
+    <p class="intro">بعد كل تسجيل، يقولك واش فهم بالضبط. إذا غلط، تعرف طول.</p>
+    <dl class="chat">
+      <div><dt>ذكرني غدا على الساعة العاشرة ليلا نعيط لخويا</dt><dd>تم حفظ التذكير غداً على الساعة العاشرة ليلاً</dd></div>
+      <div><dt>كي نرجع لمسيلة ذكرني نتلاقا مع فلان</dt><dd>تم حفظ التذكير عند وصولك إلى المسيلة</dd></div>
+      <div><dt lang="fr" dir="ltr">rappelle-moi demain à 15h30 de payer la facture</dt><dd>تم حفظ التذكير غداً على الساعة الثالثة والنصف مساءً</dd></div>
+      <div><dt>كل مرة ندخل فيها للعاصمة ذكرني نعيط لعمي</dt><dd>تم حفظ التذكير كل مرة تصل فيها إلى الجزائر العاصمة</dd></div>
+      <div><dt>احفظ هاد البلاصة باسم الدار</dt><dd>تم حفظ المكان: الدار</dd></div>
+    </dl>
+    <p class="aside">تذكيرات الوقت ترن كي المنبه. تذكيرات الأماكن توصلك كإشعار كي توصل، ويقدر يتأخر بضع دقائق. هاذ الميزة جديدة ومازالت تجريبية.</p>
+  </section>
+
+  <section class="watch" id="video" aria-labelledby="video-title">
+    <div class="watch-grid">
+      <div>
+        <h2 id="video-title">شوفو في دقيقة</h2>
+        <p>من الضغطة الأولى حتى يفكرك في الوقت وكي توصل للمكان. شغّل الصوت.</p>
+        <p class="fine">باش يفهمك بلا إنترنت، يحمّل نموذج الصوت مرة وحدة (<bdi dir="ltr">190 MB</bdi>).</p>
+      </div>
+      <video controls playsinline preload="metadata" poster="poster.jpg" width="1080" height="1920" aria-label="فيديو تعريفي بتطبيق تذكير، حوالي دقيقة">
+        <source src="tadhkir.mp4" type="video/mp4">
+        <a href="tadhkir.mp4">حمّل الفيديو</a>
+      </video>
+    </div>
+  </section>
+
+  <section class="install" id="download" aria-labelledby="install-title">
+    <h2 id="install-title">ثبتو في 4 خطوات</h2>
+    <ol>
+      <li><b>حمّل الملف</b> من الزر اللي تحت.</li>
+      <li><b>افتح الملف.</b> إذا طلب الهاتف، اسمح لـChrome بتثبيت التطبيقات. التطبيق ماشي من Google Play، لهذا يقدر يبان تنبيه من الهاتف.</li>
+      <li><b>حمّل نموذج الصوت</b> من داخل التطبيق (<bdi dir="ltr">190 MB</bdi>). الأحسن بـWi‑Fi، ويتحمّل مرة وحدة برك.</li>
+      <li><b>اضغط على الميكروفون</b> واسمح بالتسجيل والإشعارات. من بعد اضغط مطولاً واهدر.</li>
+    </ol>
+    <a class="get get-dark" data-download href="tadhkir-0.2.0.apk" download>حمّل التطبيق</a>
+    <p class="fine" data-fit>النسخة 0.2.0 التجريبية، <bdi dir="ltr">4.9 MB</bdi>، لأندرويد 8 وما فوق (64 بت)</p>
+  </section>
+
+  <section class="more" id="privacy" aria-labelledby="more-title">
+    <h2 id="more-title">قبل ما تحمّلو</h2>
+    <details open>
+      <summary>وين يروح صوتي؟</summary>
+      <p>ما يخرجش من هاتفك. الكلام يتحول لنص داخل الهاتف، والتذكيرات تتحفظ فيه. ما كاينش حساب. إذا استعملت صفحة «تدريب»، تسجيلاتها تبقى ثاني في الهاتف.</p>
+    </details>
+    <details>
+      <summary>علاش يستعمل الإنترنت والموقع؟</summary>
+      <p>التطبيق يستعمل الإنترنت باش يحمّل نموذج الصوت من Hugging Face مرة وحدة. كيما أي تحميل، الموقع اللي تحمّل منو يقدر يشوف عنوان IP تاعك.</p>
+      <p>الموقع الجغرافي يخدم غير إذا سمحت بيه: باش ينبهك كي توصل، حتى والتطبيق مسكّر، ولا باش يحفظ البلاصة اللي راك فيها. خدمات Google في هاتفك هي اللي تحسبه. الأماكن اللي طلبتها تتحفظ في الهاتف، والتطبيق ما يسجلش تنقلاتك.</p>
+    </details>
+    <details>
+      <summary>يقدر يغلط؟</summary>
+      <p>إيه، مازال نسخة تجريبية، خاصة مع الصداع ولا كي تهدر بالخف. اقرا الرسالة بعد كل تسجيل. وإذا ما فهمش الوقت، يقولك تعاود وما يخترعش تاريخ.</p>
+    </details>
+    <details>
+      <summary>يخدم على كل الهواتف؟</summary>
+      <p>يخدم على أندرويد 8 وما فوق بمعالج ARM 64 بت. تذكيرات الأماكن تحتاج خدمات Google. ما كاينش نسخة للآيفون ضرك. جربناه على Galaxy S24، ومازال ما تجربش على كل الهواتف.</p>
+    </details>
+    <details>
+      <summary>كيفاش نحدّثو؟</summary>
+      <p>ارجع لهذا الموقع، حمّل النسخة الجديدة وثبتها فوق القديمة. ما تنحيش القديمة قبل، باش ما تروحش تذكيراتك.</p>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <p class="brand"><img src="logo.svg" alt="" width="36" height="36" loading="lazy"> تذكير</p>
+  <p>فهم الصوت: <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a> ونموذج Whisper برخصة MIT. بيانات المدن: <a href="https://www.geonames.org">GeoNames</a> مع تعديلات، برخصة <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. الخطوط: Alexandria وIBM Plex برخصة OFL.</p>
+  <details class="hash"><summary>بصمة ملف التطبيق (SHA-256)</summary><code dir="ltr">4714667570dc880693db8f692a31f5e57749b69caec14066b708d00702376f74</code></details>
+</footer>
+
+<div class="dock" id="dock" hidden><a class="get" data-download href="tadhkir-0.2.0.apk" download>حمّل التطبيق</a></div>
+<script src="app.js" defer></script>
+</body>
+</html>
